@@ -40,5 +40,7 @@ Als de gebruiker de oplossing vindt voor een breinbreker spel, dan opent activit
 ### Implementatie aandachtspunten
 Er zijn een aantal punten die van belang zijn voor de implementatie van deze applicatie:
 1. Allereerst zal er een algoritme bedacht moeten worden dat de puzzels genereert. Het is namelijk de bedoeling dat de gebruiker elke keer een andere puzzel kan spelen.
+
 2. Als de gebruiker het spel afsluit, moet hij in staat zijn op een later moment weer verder te spelen. Het spelbord moet dus opgeslagen kunnen worden. Ook de highscores moeten worden onthouden. Dit alles zal met behulp van de SharedPreferences Class bewerkstelligd worden.
+
 3. Er zal een aangepaste EditText box gecreëerd moeten worden waarbij de gebruiker getal voor getal kan scrollen. 
