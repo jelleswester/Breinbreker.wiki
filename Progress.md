@@ -12,8 +12,21 @@ _TODO 13-1-2015:_
 - method newGame() bug vrij gemaakt.
 
 _TODO 14-1-2015:_
-- method newGame() omzetten in class newGame
-- method saveGame() omzetten in class saveGame
-- method numberToLetters() schrijven (veranderd nummers in letters die laten zien kunnen worden)
+- method newGame() omzetten in class newGame.
+- method saveGame() omzetten in class saveGame.
+- method createCharacters() schrijven (veranderd nummers in letters die laten zien kunnen worden).
+
+##### Woensdag 14-1-2015:
+- class CreateGame() gemaakt.
+- method newGame aan CreateGame() class toegevoegd.
+- method saveGame() aan CreateGame() class toegevoegd.
+- method createCharacters() geschreven in CreateGame() class.
+- review voor een ander gedaan.
+
+_TODO 15-1-2015:_
+- bugs uit createCharacters() halen.
+- gameWon() method schrijven.
+- layout tableView.
+- werking van numberpickers uitzoeken.
 
 
