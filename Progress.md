@@ -29,4 +29,12 @@ _TODO 15-1-2015:_
 - layout tableView.
 - werking van numberpickers uitzoeken.
 
+##### Donderdag 15-1-2015:
+- gameWon() method geschreven.
+- gekeken naar numberpicker.
+
+_TODO 16-1-2015:_
+- Verder met de complete layout.
+- Presenteren.
+
 
