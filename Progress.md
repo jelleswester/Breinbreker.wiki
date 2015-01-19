@@ -47,6 +47,13 @@ _TODO 19-1-2015:_
 - afmaken opslaan highscores etc.
 - invoegmethode bedenken.
 
+##### Maandag 19-1-2015:
+- gewerkt aan opslaan.
+- numberpicker als invoegmethode uitwerken.
+
+_TODO 20-1-2015:_
+- numberpicker verder uitwerken
+
 
 
 
