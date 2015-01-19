@@ -37,4 +37,16 @@ _TODO 16-1-2015:_
 - Verder met de complete layout.
 - Presenteren.
 
+##### Vrijdag 16-1-2015:
+- gewerkt aan opslaan numbersArray, symbolsArray, charactersArray.
+- gewerkt aan layout highscore (functioneel).
+- gewerkt aan opslaan highscores.
+
+_TODO 19-1-2015:_
+- afmaken opslaan spelboard arrays.
+- afmaken opslaan highscores etc.
+- invoegmethode bedenken.
+
+
+
 
