@@ -52,7 +52,19 @@ _TODO 19-1-2015:_
 - numberpicker als invoegmethode uitwerken.
 
 _TODO 20-1-2015:_
-- numberpicker verder uitwerken
+- numberpicker verder uitwerken.
+
+##### Dinsdag 20-1-2015:
+- numberpicker bugs verwijderd.
+- opslaan userinput (answersArray) voltooid.
+- gameWon() voltooid.
+- begin gemaakt aan synchroon numberpicker scrollen.
+
+_TODO 21-1-2015:_
+- synchroon numberpicker scrollen afmaken.
+- instellen dat er pas gecheckt wordt of game gewonnen is en synchroon scrollen als numberpicker losgelaten wordt.
+- lokale highscore afronden.
+
 
 
 
