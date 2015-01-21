@@ -65,6 +65,19 @@ _TODO 21-1-2015:_
 - instellen dat er pas gecheckt wordt of game gewonnen is en synchroon scrollen als numberpicker losgelaten wordt.
 - lokale highscore afronden.
 
+##### Woensdag 21-1-2015:
+- synchroon numberpicker scrollen gefixt.
+- ingesteld dat er pas wordt gecheckt nadat de scroller wordt losgelaten.
+- de juiste numberpickers worden op disabled gezet als het getal korter is dan 4 cijfers.
+- answerarray wordt ook geupdate wanneer er gescrollt wordt. 
+- review.
+
+_TODO 22-1-2015:_
+- maak alles af voor minimum viable product (functioneel).
+- maak code netjes (creëer juiste classes).
+- layout.
+
+
 
 
 
