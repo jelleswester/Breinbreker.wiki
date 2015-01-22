@@ -77,6 +77,16 @@ _TODO 22-1-2015:_
 - maak code netjes (creëer juiste classes).
 - layout.
 
+##### Donderdag 22-1-2015:
+- functioneel alles afgemaakt
+- aparte classes gecreëerd voor opslaan, gamecontrol en highscorecontrol
+- code deels opgeschoond
+
+_TODO 23-1-2015:_
+- code verder opschonen
+- layout
+- presenteren
+
 
 
 
