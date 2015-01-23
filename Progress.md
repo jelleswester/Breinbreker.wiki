@@ -87,6 +87,11 @@ _TODO 23-1-2015:_
 - layout
 - presenteren
 
+##### Vrijdag 23-1-2015:
+- gewerkt aan de layout.
+- presenteren.
+- MVP af functioneel gemaakt.
+
 
 
 
