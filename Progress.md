@@ -92,7 +92,19 @@ _TODO 23-1-2015:_
 - presenteren.
 - MVP af functioneel gemaakt.
 
+_TODO 26-1-2015:_
+- hintbutton.
+- highscore online via parse.com.
+- layout.
+- scrollen fixen.
 
+##### Maandag 26-1-2015:
+- gewerkt aan hintbutton.
+
+_TODO 27-1-2015:_
+- highscore opslaan via parse.com.
+- onvaluechangedlistener ipv onscrolllistener.
+- layout.
 
 
 
