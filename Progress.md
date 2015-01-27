@@ -106,6 +106,12 @@ _TODO 27-1-2015:_
 - onvaluechangedlistener ipv onscrolllistener.
 - layout.
 
+##### Dinsdag 27-1-2015:
+- hint gefixt.
+- onvaluechangedlistener geimplementeerd.
+- highscore via parse.com bijna af. Alleen in ophalen data zit nog een bug.
+- layout een beetje.
+
 
 
 
