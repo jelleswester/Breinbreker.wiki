@@ -13,8 +13,3 @@
 - bouw meer Classes in zodat meer code herbruikt kan worden.
 - let op comments.
 - headers ontbreken nog.
-
-
-##### 18-1-2015 Comments Riaan:
-- headers ontbreken nog.
-- regel lengte.
