@@ -112,6 +112,11 @@ _TODO 27-1-2015:_
 - highscore via parse.com bijna af. Alleen in ophalen data zit nog een bug.
 - layout een beetje.
 
+##### Woensdag 28-1-2015:
+- allerlei kleine dingen: valuechangedlistener toch weer aangepast, hint verbeterd, aantal extra features ingebouwd.
+- highscore via parse.com afgemaakt.
+- layout.
+
 
 
 
