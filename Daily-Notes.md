@@ -1,122 +1,86 @@
-##### Maandag 12-1-2015:
-- Alle 10 de varianten in de method newGame() gemaakt.
-- SymbolArray laten zien in tableview.
-- NumberArray laten zien in tableview.
+## Week 2
 
-_TODO 13-1-2015:_
-- Bugs halen uit method NewGame().
+##### Maandag 12-1-2015:
+- Alle 10 de varianten in de method newGame() in de GamePlayActivity gemaakt.
+- SymbolsArray laten zien in TableView (findViewById).
+- NumbersArray laten zien in TableView (findViewById).
 
 ##### Dinsdag 13-1-2015:
-- 9 extra varianten toegevoegd aan de method newGame().
-- code in method newGame() opgeschoond.
-- method newGame() bug vrij gemaakt.
-
-_TODO 14-1-2015:_
-- method newGame() omzetten in class newGame.
-- method saveGame() omzetten in class saveGame.
-- method createCharacters() schrijven (veranderd nummers in letters die laten zien kunnen worden).
+- Method NewGame() bug vrij gemaakt. 
+- Code in method newGame opgeschoond.
+- 9 Extra varianten toegevoegd aan NewGame(). 
 
 ##### Woensdag 14-1-2015:
-- class CreateGame() gemaakt.
-- method newGame aan CreateGame() class toegevoegd.
-- method saveGame() aan CreateGame() class toegevoegd.
-- method createCharacters() geschreven in CreateGame() class.
-- review voor een ander gedaan.
-
-_TODO 15-1-2015:_
-- bugs uit createCharacters() halen.
-- gameWon() method schrijven.
-- layout tableView.
-- werking van numberpickers uitzoeken.
+- Class CreateGame() gemaakt.
+- Method newGame() aan CreateGame() class toegevoegd.
+- Code voor method saveGame() geschreven in CreateGame() class.
+- Code voor method createCharacters() geschreven in CreateGame() class.
+- Review Ramon.
 
 ##### Donderdag 15-1-2015:
-- gameWon() method geschreven.
-- gekeken naar numberpicker.
-
-_TODO 16-1-2015:_
-- Verder met de complete layout.
-- Presenteren.
+- Bugs uit method createCharacters() gehaald.
+- GameWon() method geschreven.
+- Uitgezocht of NumberPicker haalbaar is.
 
 ##### Vrijdag 16-1-2015:
-- gewerkt aan opslaan numbersArray, symbolsArray, charactersArray.
-- gewerkt aan layout highscore (functioneel).
-- gewerkt aan opslaan highscores.
+- Gewerkt aan het opslaan van numbersArray, symbolsArray en charactersArray in SharedPreferences.
+- Gewerkt aan de xml layout van HighScoreActivity
+- Gewerkt aan het opslaan van de HighScores in SharedPreferences.
+- Presentatie in A1.22. 
 
-_TODO 19-1-2015:_
-- afmaken opslaan spelboard arrays.
-- afmaken opslaan highscores etc.
-- invoegmethode bedenken.
+
+## Week 3
 
 ##### Maandag 19-1-2015:
-- gewerkt aan opslaan.
-- numberpicker als invoegmethode uitwerken.
-
-_TODO 20-1-2015:_
-- numberpicker verder uitwerken.
+- Verder gewerkt aan het opslaan van het spel.
+- NumberPickers als invoegmethode begonnen uit te werken.
 
 ##### Dinsdag 20-1-2015:
-- numberpicker bugs verwijderd.
-- opslaan userinput (answersArray) voltooid.
-- gameWon() voltooid.
-- begin gemaakt aan synchroon numberpicker scrollen.
-
-_TODO 21-1-2015:_
-- synchroon numberpicker scrollen afmaken.
-- instellen dat er pas gecheckt wordt of game gewonnen is en synchroon scrollen als numberpicker losgelaten wordt.
-- lokale highscore afronden.
+- Bugs uit NumberPickers invoegmethode gehaald.
+- Het opslaan van de userinput (answersArray) voltooid.
+- Methode gameWon() voltooid en getest (werkt).
+- Begin gemaakt aan het synchroon kunnen scrollen van NumberPickers.
 
 ##### Woensdag 21-1-2015:
-- synchroon numberpicker scrollen gefixt.
-- ingesteld dat er pas wordt gecheckt nadat de scroller wordt losgelaten.
-- de juiste numberpickers worden op disabled gezet als het getal korter is dan 4 cijfers.
-- answerarray wordt ook geupdate wanneer er gescrollt wordt. 
-- review.
-
-_TODO 22-1-2015:_
-- maak alles af voor minimum viable product (functioneel).
-- maak code netjes (creëer juiste classes).
-- layout.
+- De NumberPickers synchroon kunnen scrollen is voltooid.
+- Met behulp van onScrollListener (ipv onValueChangedListener) ervoor gezorgd dat er pas gecheckt wordt of het spel is afgelopen in plaats van continu tijdens het scrollen.
+- Ervoor gezorgd dat de juiste NumberPickers op 'disabled' worden gezet als het getal korter is dan vier cijfers.
+- AnswersArray wordt ook geüpdatet wanneer er een willekeurige NumberPicker scrollt. 
+- Review Ferron.
 
 ##### Donderdag 22-1-2015:
-- functioneel alles afgemaakt
-- aparte classes gecreëerd voor opslaan, gamecontrol en highscorecontrol
-- code deels opgeschoond
-
-_TODO 23-1-2015:_
-- code verder opschonen
-- layout
-- presenteren
+- Functioneel alles afgemaakt.
+- Aparte Classes gecreëerd voor het opslaan met SharedPreferences (GameSavings), game control (GameController) en high score control (HighScoreController).
+- Code deels opgeschoond.
 
 ##### Vrijdag 23-1-2015:
-- gewerkt aan de layout.
-- presenteren.
-- MVP af functioneel gemaakt.
+- Gewerkt aan de layout van GamePlayActivity.
+- Presentatie in A1.22.
+- Minimum Viable Product afgemaakt.
 
-_TODO 26-1-2015:_
-- hintbutton.
-- highscore online via parse.com.
-- layout.
-- scrollen fixen.
+
+## Week 4
 
 ##### Maandag 26-1-2015:
-- gewerkt aan hintbutton.
-
-_TODO 27-1-2015:_
-- highscore opslaan via parse.com.
-- onvaluechangedlistener ipv onscrolllistener.
-- layout.
+- Gewerkt aan het implementeren van een hint button.
 
 ##### Dinsdag 27-1-2015:
-- hint gefixt.
-- onvaluechangedlistener geimplementeerd.
-- highscore via parse.com bijna af. Alleen in ophalen data zit nog een bug.
-- layout een beetje.
+- De werking van de hint button voltooid.
+- OnvalueChangedListener voor de NumberPickers weer geïmplementeerd, omdat dat foutloos werkt in vergelijking met onScrollListener (Het enige probleem is dat hij continu checkt of het spel gewonnen is, dus dat moet nog opgelost worden).
+- Online high score via Parse.com geïmplementeerd. Alleen in het ophalen van de data zit nog één bug.
+- Kort aan de layout gewerkt.
 
 ##### Woensdag 28-1-2015:
-- allerlei kleine dingen: valuechangedlistener toch weer aangepast, hint verbeterd, aantal extra features ingebouwd.
-- highscore via parse.com afgemaakt.
-- layout.
+- De bug opgelost met het ophalen van de high scores van Parse.com.
+- De bug uit onValueChangedListener gehaald. Hij checkt nu slechts eenmalig of het spel afgelopen is nadat een NumberPicker is gescrolld.
+- Een timer geïmplementeerd waar ook de 'time penalty' voor de gekregen hints aan worden toegevoegd.
+- Wanneer de gebruiker een hint ontvangt wordt de betreffende NumberPicker op 'disabled' gezet, zodat de gebruiker niet per ongeluk toch die NumberPicker kan scrollen. Dit wordt ook opgeslagen zodra de gebruiker de app afsluit.
+- Een hoop kleine bugs opgelost, zodat de app volledig werkend is.
+- Gewerkt aan de layout.
+- Review Riaan.
 
-
+##### Donderdag 29-1-2015:
+- Gewerkt aan het process book.
+- Alle code nogmaals doorgelopen en opgeschoond.
 
 
