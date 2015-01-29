@@ -37,8 +37,12 @@ In het win scherm (YouWonActivity) bevinden zich twee knoppen: 'Back' en 'Save'.
 
 ![HighScoreActivity Local](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Screenshot_2015-01-29-12-06-26.png)
 
-![HighScoreActivity Online]()
+![HighScoreActivity Online](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Screenshot_2015-01-29-13-41-54.png)
 
+Het highscore scherm (HighScoreActivity) bevat de top 10 met beste scores en twee knoppen: 'Back' en 'Online/My Own'. HighScoreActivity kan eigenlijk twee verschillende soorten scores laten zien, namelijk de gebruiker zijn eigen beste scores en de totale highscore online. Wanneer de gebruiker voor het eerst in het highscore scherm komt zullen eerst altijd de eigen beste scores laten zien worden. Wanneer de gebruiker dan op de 'Online' knop drukt, zal dezelfde activity opnieuw openen, alleen dan de online scores laten zien. Verder veranderd de 'Online' knop dan in de 'My Own' knop, waarmee de gebruiker weer terug kan gaan naar zijn eigen beste scores. De eigen beste scores worden opgeslagen met behulp van SharedPreferences en de online scores worden opgeslagen in een database op www.parse.com. De 'Back' knop leidt de gebruiker terug naar het beginscherm.
+
+## Mininum Viable Product (MVP) & Nice To Have Features (NTHF)
+Het MVP
 
 
 
