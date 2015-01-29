@@ -11,15 +11,20 @@ De breinbreker applicatie is een spelletje dat enigszins lijkt op het Sudoku spe
 ![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Breinbreker.png)
 
 ### Hoe ziet deze app eruit? 
-Activity 1: StartScreen
+In dit gedeelte van het process book worden de geïmplementeerde activities apart besproken. Ook worden er screenshots laten zien van hoe het vooraf bedacht is en hoe het uiteindelijk eruit is komen te zien.
 
-![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Startscreen.png)
+Activity 1: StartScreenActivity
 
-Als de app opgestart wordt zal activity 1 openen, genaamd StartScreen. In deze activity zullen zich een startknop en een highscore knop bevinden.
+![Afbeelding 1](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Startscreen.png)
+![Afbeelding 2](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Screenshot_2015-01-29-12-06-05.png)
+
+Als de app opgestart wordt zal activity 1 openen, genaamd StartScreen. In deze activity zullen zich een startknop en een highscore knop bevinden. Afbeelding 1 laat de mock up uit het voorstel zien en afbeelding 2 is een screenshot van hoe het uiteindelijk is geworden.
 
 ##### Activity 2: GamePlay
 
 ![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/GamePlay.png)
+
+Als de gebruiker in het StartScreenActivity klikt 
 
 Als de gebruiker op de startknop drukt zal activity 2, genaamd GamePlay openen. Deze activity zal het spelcomponent bevatten. Om het spelbord te creëeren zal hier waarschijnlijk gebruik worden gemaakt van een TableView of een GridView. Belangrijk hierbij is dat de user interface niet mag verdwijnen als de gebruiker een getal wilt invoeren. Daarom kan er niet gebruik gemaakt worden van een standaard EditText box. Hierbij komt er namelijk een toetsenbord naar voren, waarbij een deel van het speelveld van het scherm zal verdwijnen. Er zal daarom een andere manier bedacht worden om de getallen te kunnen invoeren. Het idee hierbij is dat er een soort van scrollers per letter zullen komen die de gebruiker één voor één op het juiste getal kan rollen. Zie de afbeelding hieronder als voorbeeld.
 
