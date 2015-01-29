@@ -3,7 +3,7 @@ _Student-number: 10004531 (new) & 6303307 (old)_
 _Course: Programming project_
 _Date: 6-1-2015_
 
-## Android Application Proposal: Breinbreker
+## Process Book: Breinbreker
 
 ### Kort samengevat:
 De breinbreker applicatie is een spelletje dat enigszins lijkt op het Sudoku spel. Het is een bestaand spel, maar tot op heden is er nog geen android applicatie van verschenen op de markt. Het spel is te zien in de onderstaande afbeelding. Het doel van het spel is om de som op te lossen. Iedere letter staat voor een cijfer en de speler moet zien te achterhalen, welke letter voor welk cijfer staat. De letters zijn wel consistent, wat betekent dat bijvoorbeeld de letter G overal voor hetzelfde cijfer staat.
