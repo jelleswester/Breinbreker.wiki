@@ -74,12 +74,15 @@ Verder zit er een functie in genaamd newGame dat een nieuw spel bedenkt en een f
 
 ##### GameController:
 
-De GameController class is geïmplementeerd om een deel van de 'gameplay' op zich te nemen.
+De GameController class is geïmplementeerd om een deel van de 'gameplay' op zich te nemen. Het bevat vier functies genaamd changeAnswer, wonGame, newHint en giveHint. De changeAnswer functie is gemaakt om alles door te voeren wanneer de gebruiker een van de NumberPickers scrollt. De wonGame functie controleert of het spel uitgespeeld is. De newHint functie controleert of de gebruiker nog een hint mag krijgen (maximaal vijf) en de giveHint functie geeft de gebruiker een hint en voert alles door in de onderliggende gameArrays. 
 
 ##### GameSavings:
 
+De GameSavings class is geïmplementeerd om alles wat opgeslagen en opgehaald moet worden vanuit SharedPreferences op zich te nemen. Voor alles dat opgeslagen en opgehaald kan worden is een 'set' en een 'get' functie gecreëerd, bijvoorbeeld 'setElapsedTime' dat de gespeelde tijd van de gebruiker zal opslaan.
+
 ##### HighScoreController:
 
+De HighScoreController class is geïmplementeerd om een groot deel met betrekking tot de highscores op zich te nemen. Het omvat vijf functies genaamd newHighScore, addLocalHighScore, addOnlineHighScore, getOnlineHighScore en convertTime. De newHighScore functie controleert of de gekregen tijd hoog genoeg is om in de highscore te komen en geeft dan ook de positie in die lijst mee. De addLocalHighScore functie voegt een nieuwe lokale highscore toe en de addOnlineHighScore functie doet dit online in de database van www.parse.com. De getOnlineHighscores functie haalt de beste 10 highscores op vanuit de online database en de convertTime functie zet de tijd van millisecondes om naar een String array met de tijd in uren, minuten en seconden.
 
 ## Waar lagen de uitdagingen?
 
