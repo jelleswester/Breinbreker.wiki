@@ -57,18 +57,48 @@ De Nice To Have Features (NTHF) omvatten:
 
 In principe zijn al de features van zowel het MVP als de NTHF features behaald.
 
+## Welke extra classes zijn er gecreëerd?
+
+Naast de vier activities zijn er nog vier classes gecreëerd:
+* CreateGame.
+* GameController.
+* GameSavings.
+* HighScoreController.
+
+Deze vier classes zullen achtereenvolgend kort toegelicht worden:
+
+##### CreateGame:
+
+De CreateGame class is geïmplementeerd om alles met betrekking tot de creatie van een spel voor zijn rekening te nemen. In CreateGame zit een functie, genaamd savedGame, dat een opgeslagen spel ophaalt uit de GameSavings class.
+Verder zit er een functie in genaamd newGame dat een nieuw spel bedenkt en een functie genaamd createCharacters dat een nieuw spel de bijbehorende letters geeft. Verder nog een functie genaamd createSymbols dat de symbolen als Strings omzet.  
+
+##### GameController:
+
+De GameController class is geïmplementeerd om een deel van de 'gameplay' op zich te nemen.
+
+##### GameSavings:
+
+##### HighScoreController:
+
+
 ## Waar lagen de uitdagingen?
 
 De grootste uitdagingen in het maken van deze app zaten voornamelijk in drie punten:
 
-* Het opslaan van het spel, met name online. 
 * Het creëren van nieuwe kloppende spellen.
 * Het maken van het spelbord.
+* Het opslaan van het spel, met name online. 
 
-Deze punten zullen achtereenvolgens toegelicht worden.
-
-##### Opslaan van het spel:
+Deze punten zullen achtereenvolgend toegelicht worden.
 
 ##### Nieuwe spellen creëren:
 
+De eerste grote uitdaging zat in het genereren van nieuwe kloppende spellen. Het is namelijk zo dat er drie verschillende dingen willekeurig kunnen veranderen, namelijk de symbolen (+, -, x, :, =), de getallen en de vertaalslag van getallen naar letters. Uiteindelijk zijn er 19 verschillende varianten van het spel geïmplementeerd waarbij elke variant andere voorwaarden heeft. Juist doordat elke variant andere voorwaarden er op nahoudt, was het niet mogelijk om dit goed samen te brengen in één kort algoritme. Ze zijn dus apart uitgewerkt en bij elk nieuw spel wordt er één willekeurig uitgepakt. De varianten zijn gebaseerd op vaste plaatsen van de symbolen. De getallen en het vertalen van de getallen naar letters gebeurt telkens willekeurig.
+
 ##### Spelbord creëren:
+
+De tweede grote uitdaging zat in het creëren van het spelbord en met name in het creëren van een invoegmethode voor de gebruiker. Doordat het spel aardig groot in omvang is past het lastig binnen het scherm van een mobiele telefoon. Daarom wilde ik niet gebruik maken van EditText boxen en een toetsenbord, omdat het toetsenbord dan ook nog extra ruimte van het scherm in zou nemen. Daarom heb ik ervoor gekozen om NumberPickers te gebruiken, waarbij de gebruiker kan scrollen naar de juiste getallen. Het bleek echter niet haalbaar om zelf een NumberPicker te creëren die bestond uit vier aparte NumberPickers. Daarom heb ik met behulp van een LinearLayout zelf negen keer vier aan elkaar geplakt. Ik heb dit helemaal uit gecodeerd in het xml bestand, omdat dit mij overzichtelijker leek dan het helemaal programmatisch te doen. Het eind resultaat is een heel framework van LinearLayouts, RelativeLayouts, TextViews en NumberPickers. Door het veelal gebruiken van 'fill_parent' past het zich wel aan op verschillende schermgroottes.  
+
+##### Opslaan van het spel:
+
+De derde grote uitdaging zat in het opslaan van het spel. Voor het opslaan van het spel is SharedPreferences gebruikt. Ook de lokale highscores worden lokaal met behulp van SharedPreferences bewaard. Het leren begrijpen van het werken met een database om de online scores op te slaan was een stuk lastiger.
