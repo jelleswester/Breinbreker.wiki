@@ -41,45 +41,34 @@ In het win scherm (YouWonActivity) bevinden zich twee knoppen: 'Back' en 'Save'.
 
 Het highscore scherm (HighScoreActivity) bevat de top 10 met beste scores en twee knoppen: 'Back' en 'Online/My Own'. HighScoreActivity kan eigenlijk twee verschillende soorten scores laten zien, namelijk de gebruiker zijn eigen beste scores en de totale highscore online. Wanneer de gebruiker voor het eerst in het highscore scherm komt zullen eerst altijd de eigen beste scores laten zien worden. Wanneer de gebruiker dan op de 'Online' knop drukt, zal dezelfde activity opnieuw openen, alleen dan de online scores laten zien. Verder veranderd de 'Online' knop dan in de 'My Own' knop, waarmee de gebruiker weer terug kan gaan naar zijn eigen beste scores. De eigen beste scores worden opgeslagen met behulp van SharedPreferences en de online scores worden opgeslagen in een database op www.parse.com. De 'Back' knop leidt de gebruiker terug naar het beginscherm.
 
-## Mininum Viable Product (MVP) & Nice To Have Features (NTHF)
-Het MVP
+## Mininum Viable Product & Nice To Have Features
+De features dat het Mininum Viable Product (MVP) moest bevatten:
+* Een beginscherm, spelscherm, win scherm en highscore scherm.
+* Het spel moest gespeeld kunnen worden (met behulp van bijvoorbeeld NumberPickers).
+* Er moeten telkens nieuwe (kloppende) spellen worden bedacht.
+* Het spel moest lokaal (SharedPreferences) opgeslagen kunnen worden.
+* De gespeelde tijd moest gemeten kunnen worden.
+* Er moesten highscores gecreëerd worden.
 
+De Nice To Have Features (NTHF) omvatten:
+* Een teller implementeren die de gespeelde tijd aan de gebruiker weergeeft.
+* Een hint optie, waarbij de gebruiker een letter ruilt voor een tijdstraf.
+* De highscores online opslaan, zodat verschillende spelers zichzelf tegen elkaar kunnen meten.
 
+In principe zijn al de features van zowel het MVP als de NTHF features behaald.
 
-Activity 1: StartScreenActivity
+## Waar lagen de uitdagingen?
 
-![Afbeelding 1](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Startscreen.png)
+De grootste uitdagingen in het maken van deze app zaten voornamelijk in drie punten:
 
+* Het opslaan van het spel, met name online. 
+* Het creëren van nieuwe kloppende spellen.
+* Het maken van het spelbord.
 
-Als de app opgestart wordt zal activity 1 openen, genaamd StartScreen. In deze activity zullen zich een startknop en een highscore knop bevinden. Afbeelding 1 laat de mock up uit het voorstel zien en afbeelding 2 is een screenshot van hoe het uiteindelijk is geworden.
+Deze punten zullen achtereenvolgens toegelicht worden.
 
-##### Activity 2: GamePlay
+##### Opslaan van het spel:
 
-![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/GamePlay.png)
+##### Nieuwe spellen creëren:
 
-Als de gebruiker in het StartScreenActivity klikt 
-
-Als de gebruiker op de startknop drukt zal activity 2, genaamd GamePlay openen. Deze activity zal het spelcomponent bevatten. Om het spelbord te creëeren zal hier waarschijnlijk gebruik worden gemaakt van een TableView of een GridView. Belangrijk hierbij is dat de user interface niet mag verdwijnen als de gebruiker een getal wilt invoeren. Daarom kan er niet gebruik gemaakt worden van een standaard EditText box. Hierbij komt er namelijk een toetsenbord naar voren, waarbij een deel van het speelveld van het scherm zal verdwijnen. Er zal daarom een andere manier bedacht worden om de getallen te kunnen invoeren. Het idee hierbij is dat er een soort van scrollers per letter zullen komen die de gebruiker één voor één op het juiste getal kan rollen. Zie de afbeelding hieronder als voorbeeld.
-
-![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/Scroller.png)
-
-##### Activity 3: HighScore
-
-![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/HighScore.png)
-
-Als de gebruiker op de high score knop drukt in activity 1 zal activity 3, genaamd HighScore openen. In deze activity worden de high scores bijgehouden. De tijd dat de speler nodig heeft om het spel af te ronden, wordt namelijk onthouden en opgeslagen in de high scores lijst.
-
-##### Activity 4: YouWon
-
-![](https://github.com/jelleswester/Breinbreker/raw/master/Pictures/YouWon.png)
-
-Als de gebruiker de oplossing vindt voor een breinbreker spel, dan opent activity 4 zich. Deze YouWon activity zal de speler feliciteren en vragen naar zijn naam op zijn high score op te slaan. Vervolgens de speler naar de HighScore activity worden geleid.
-
-### Implementatie aandachtspunten
-Er zijn een aantal punten die van belang zijn voor de implementatie van deze applicatie:
-
-1. Allereerst zal er een algoritme bedacht moeten worden dat de puzzels genereert. Het is namelijk de bedoeling dat de gebruiker elke keer een andere puzzel kan spelen.
-
-2. Als de gebruiker het spel afsluit, moet hij in staat zijn op een later moment weer verder te spelen. Het spelbord moet dus opgeslagen kunnen worden. Ook de highscores moeten worden onthouden. Dit alles zal met behulp van de SharedPreferences Class bewerkstelligd worden.
-
-3. Er zal een aangepaste EditText box gecreëerd moeten worden waarbij de gebruiker getal voor getal kan scrollen. 
+##### Spelbord creëren:
